@@ -8,6 +8,9 @@ A responsive portfolio for **Usama Fathi**, Odoo Development Team Lead and devel
 
 | Project | Focus | Availability |
 | --- | --- | --- |
+| GhostForge Construction Management | 12-addon tender-to-closeout suite: BOQ, contract, cost, IPC, accounting, forecasting, portals | [Odoo Apps](https://apps.odoo.com/apps/modules/19.0/ghostforge_construction_suite) · [EN/AR manuals](https://drive.google.com/drive/folders/1iBM19rhi4JAzCxd9nTJoxpsogw3cQQx0?usp=drive_link) · Production qualification pending |
+| GhostForge Control Tower | 23 configurable evaluators, incident lifecycle, risk, SLA, scan coverage, technical health | [Odoo Apps](https://apps.odoo.com/apps/modules/19.0/ghostforge_control_suite) · Restricted development evidence |
+| GhostPilot | Odoo source inspection, static analysis, dependencies, model relationships, change review | [Public release hub](https://github.com/UsamaFathi/GhostPilot-releases) · Public release pending |
 | GhostForge Medical AI Suite | Odoo 19 medical centers, appointment operations, pharmacy, analytics, optional evidence-based AI | Technically validated release candidate; customer deployment qualification required |
 | GhostForge Domestic Shipping Management | Waybills, route planning, pickup, driver/merchant portals, POD, COD settlement, tracking and APIs | Private Odoo 19 project |
 | GhostForge Project Inventory Valuation | Auditable project-specific stock ownership, managerial AVCO, budgets and procurement control | Private Odoo 19 project |
@@ -26,11 +29,14 @@ The site also showcases Law Firm Management, EMS Lead-to-Project, Scope & Telesc
 - The project inventory managerial AVCO calculation does not modify native Odoo stock valuation or accounting.
 - HR settlement review is not payroll or payment execution.
 
+- Construction and Control Tower screenshots use synthetic evaluation data; not evidence of customer production use.
+- GhostPilot remains proprietary closed-source freeware; an approved public download has not yet been released.
+
 ## Portfolio sections
 
 - Introduction and GhostForge product focus
 - Odoo services and technical specializations
-- Professional experience
+- Professional experience and [updated CV (PDF)](docs/Usama_Fathi_Odoo_Development_Lead_CV.pdf)
 - Searchable, filterable project showcases with status indicators
 - Technical skills and AI engineering direction
 - Education, graduation project, and contact options
