@@ -12,13 +12,15 @@ A responsive portfolio for **Usama Fathi**, Odoo Development Team Lead and devel
 | GhostForge Control Tower | 23 configurable evaluators, incident lifecycle, risk, SLA, scan coverage, technical health | [Odoo Apps](https://apps.odoo.com/apps/modules/19.0/ghostforge_control_suite) · Restricted development evidence |
 | GhostPilot | Odoo source inspection, static analysis, dependencies, model relationships, change review | [Public release hub](https://github.com/UsamaFathi/GhostPilot-releases) · Public release pending |
 | GhostForge Medical AI Suite | Odoo 19 medical centers, appointment operations, pharmacy, analytics, optional evidence-based AI | Technically validated release candidate; customer deployment qualification required |
-| GhostForge Domestic Shipping Management | Waybills, route planning, pickup, driver/merchant portals, POD, COD settlement, tracking and APIs | Private Odoo 19 project |
-| GhostForge Project Inventory Valuation | Auditable project-specific stock ownership, managerial AVCO, budgets and procurement control | Private Odoo 19 project |
+| GhostForge Domestic Shipping Management | Waybills, route planning, pickup, driver/merchant portals, POD, COD settlement, tracking and APIs | [Odoo Apps](https://apps.odoo.com/apps/modules/19.0/domestic_shipping_management) |
+| GhostForge Project Inventory Valuation | Auditable project-specific stock ownership, managerial AVCO, budgets and procurement control | [Odoo Apps](https://apps.odoo.com/apps/modules/19.0/project_inventory_valuation) |
 | GhostForge Odoo Addon Migrator | Windows/Ubuntu desktop and CLI migration assistance for Odoo 14–19 | [Public v1.0.5 releases](https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases) |
-| GhostForge HR Compliance Suite | Attendance policies, biometric integration, custody, offboarding, leave/settlement reviews, Egypt/Saudi compliance | Private modular Odoo 19 suite |
+| GhostForge HR Compliance Suite | Attendance policies, biometric integration, custody, offboarding, leave/settlement reviews, Egypt/Saudi compliance | [Attendance](https://apps.odoo.com/apps/modules/19.0/ghostforge_attendance) · [Biometric](https://apps.odoo.com/apps/modules/19.0/ghostforge_biometric) · [Resignation](https://apps.odoo.com/apps/modules/19.0/ghostforge_resignation) |
+| GhostForge StockPulse | Demand forecasting, safety stock and multi-warehouse replenishment | [Odoo Apps](https://apps.odoo.com/apps/modules/19.0/uf_stock_pulse) |
+| POS Bank Fees Automation | Payment fees, taxes, order traceability and accounting entries | [Odoo Apps](https://apps.odoo.com/apps/modules/19.0/pos_bank_fees) |
 | GhostForge Real Estate Management | Unit availability, CRM, reservations, installments, handover, rentals and tenant operations | Private project in active development |
 
-The site also showcases Law Firm Management, EMS Lead-to-Project, Scope & Telescope, POS Bank Fees, Combo Products, and Nazel Hotel Integration.
+The site also showcases Law Firm Management, EMS Lead-to-Project, Scope & Telescope, Combo Products, and Nazel Hotel Integration.
 
 ### Product boundaries
 
